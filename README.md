@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning CS Fundamental Java , Spring Boot , Ai <br>👯 I'm looking to collaborate on open-source Java or Spring Boot projects<br>⚡ Fun fact : <br><br>🛠 Tech Stack<br>Java · Spring Boot · Spring Data JPA · MySQL · Git · Postman · Maven<br>
+🌱 I’m currently learning CS Fundamental Java , Spring Boot , Ai <br>👯 I'm looking to collaborate on open-source Java or Spring Boot projects<br>⚡ Fun fact : <br><br>🛠 Tech Stack<br>Java · Spring Boot · Spring Data JPA · PostgreSql · Git · Postman · Maven<br>
 
 
 ## 🌐 Socials:
